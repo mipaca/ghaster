@@ -2,6 +2,6 @@
   "pack": {
     "description": "Ghaster — named happy ghasts (Falkor, Pegasus, Toothless) fly faster when ridden.",
     "min_format": [94, 1],
-    "max_format": 121
+    "max_format": 129
   }
 }

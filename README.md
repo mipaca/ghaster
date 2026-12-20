@@ -2,7 +2,7 @@
 
 A small Minecraft Java data pack that makes named happy ghasts fly faster while a player is riding them.
 
-Tested on Minecraft: Java Edition 1.21.11 through 26.3 (data pack formats 94.1 to 121).
+Tested on Minecraft: Java Edition 1.21.11 through 26.4.1 (data pack formats 94.1 to 129).
 
 ## Speed boosts
 
